@@ -19,7 +19,7 @@ I'm a beginner on my AI/ML journey, focused on becoming a Gen AI engineer. I'm b
 
 ## 🗺️ My learning roadmap
 - [x] Start my GitHub profile
-- [ ] Python fundamentals
+- [X] Python fundamentals
 - [ ] NumPy, Pandas, data handling
 - [ ] ML basics (scikit-learn)
 - [ ] LLM APIs, prompt engineering
@@ -32,8 +32,8 @@ I'm a beginner on my AI/ML journey, focused on becoming a Gen AI engineer. I'm b
 | Coming soon | My first Gen AI project | 🔨 In progress |
 
 ## 📫 Connect with me
-- 💼 LinkedIn: [your link]
-- 📧 Email: [your email]
+- 💼 LinkedIn: https://www.linkedin.com/in/gagan-beniwal-493078335/
+- 📧 Email: gaganbeniwal63@gmail.com
 
 ---
 *Beginner today, building daily.*
